@@ -1,0 +1,8 @@
+{
+  "filename": "bovine.db0_3.22.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "bovine.db0",
+  "source_ver": "src/contrib/bovine.db0_3.22.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/bovine.db0_3.22.0.tar.gz",
+  "version": "3.22.0"
+}
